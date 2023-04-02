@@ -17,3 +17,7 @@
 ### Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.
 - Major
 - 10+ min
+
+### Do not use Array index in keys
+- Major
+- 5 min
